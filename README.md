@@ -27,6 +27,15 @@ or lyrics.
 
 ---
 
+## Dataset
+
+The dataset used for this project is publicly available on Kaggle:
+
+Spotify Tracks Dataset  
+https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
+
+Note: The CSV file is not included in this repository due to size constraints.
+
 ## Technologies Used
 
 - Python
